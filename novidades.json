@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.5",
+  "date": "2026-12-26",
+  "title": "Quedas com ragdoll",
+  "resumo": "Os corpos caem com física: tombam, encostam-se a mesas e paredes e nenhuma parte entra noutra. As luvas já não atravessam as mangas, o lança-granadas tem recarga nova e saíram dos móveis as caixas, os inimigos e a arma da missão 7 que estavam lá metidos.",
+  "fotos": [
+   {
+    "agora": "quedas.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.4",
   "date": "2026-12-26",
   "title": "Caçadeira nova, de cinco tiros",

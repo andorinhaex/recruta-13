@@ -1,8 +1,8 @@
 {
- "version": "1.0.4",
- "sha256": "e049b80697c21ade828bb984665bcb76ef31150ddccf047aba9f75fb0fd464d9",
- "sig": "e4/2ZfUTRXgyLPY4Infu30kaFxRROLSOPm2NMH1Mfo+R0TxFErgdHCr0d2/RUprY3v2P0QY5jcq8VQ7Ddtb6Aw==",
- "notes": "Caçadeira nova de bombeio, com cinco tiros e recarga cartucho a cartucho.",
+ "version": "1.0.5",
+ "sha256": "99cf15f4e485411bb4b8d8167c5067bfb00ffd2cd1a021d4d36f549cc8439355",
+ "sig": "3hjfz9GfBFVpkQl/zDwmhdk6nOa4tLNjUJ9EsYjzS38EWV9I4vdMle4JUqbmuoTOWfTsJy4H2Wbey7z0urPIBA==",
+ "notes": "Os corpos caem com ragdoll, as luvas já não atravessam as mangas e há vários erros corrigidos.",
  "minShell": "1.0.0",
- "size": 50696771
+ "size": 50458564
 }
