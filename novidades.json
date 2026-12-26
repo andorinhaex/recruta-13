@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.3",
+  "date": "2026-12-26",
+  "title": "Os prisioneiros soltam-se",
+  "resumo": "As cordas caem, esfregam os pulsos, tiram o saco ou a venda e levantam-se antes de te seguirem. As mãos atadas já não se atravessam.",
+  "fotos": [
+   {
+    "agora": "soltar.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.2",
   "date": "2026-12-26",
   "title": "Pulsos dos prisioneiros",
