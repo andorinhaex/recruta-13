@@ -1,8 +1,8 @@
 {
- "version": "1.0.1",
- "sha256": "c8b78cccd2c86d445c7f2b3767868879d9feaa70181cbdb0f0b1604fe3853eae",
- "sig": "bNCEa9zQMh2I0NK+1VZGjkPe7KGd6xE2MBd/Fv0PQyGmYcEigxuDv1wXjEIxHOPQk4keDB+6cjRHVtCp46RzDQ==",
- "notes": "Cabeças novas para os prisioneiros.",
+ "version": "1.0.2",
+ "sha256": "33b7f6eab820d7edf502c0713c9ad8fdad1280f1f8da80bc1ecf43df05001f24",
+ "sig": "GD+vwbOvqnyBmiYF4OBqmFV6aAWMDZSpOnKZLCrMZama3poLQ2KfSx7csnq2UIJqPBriTyQwV8apze7eUVUuBg==",
+ "notes": "Cabeças e pulsos novos para os prisioneiros.",
  "minShell": "1.0.0",
- "size": 50686096
+ "size": 50678331
 }
