@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.1",
+  "date": "2026-12-26",
+  "title": "Cabeças novas para os prisioneiros",
+  "resumo": "Têm agora um saco na cabeça ou uma venda por cima do passa-montanhas. Depois de soltos, usam óculos de proteção.",
+  "fotos": [
+   {
+    "agora": "prisioneiros.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.0",
   "date": "2026-12-26",
   "title": "O Recruta 13 chega ao Castrum",
