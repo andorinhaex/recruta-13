@@ -1,8 +1,8 @@
 {
- "version": "1.0.3",
- "sha256": "ee57845b18f23dc830a5dec9e76ca1ad51b2c67a8a0cd94bd5c30d6f716f86a6",
- "sig": "CHqnPplJb/nX6SM96wac3u3OtFUSJVZm4Eer4o1pxybVfvB7R62uupruPoAmmp7LFDqOTO+hTucRghgfBQIiDw==",
- "notes": "Os prisioneiros soltam-se e as mãos atadas já não se atravessam.",
+ "version": "1.0.4",
+ "sha256": "e049b80697c21ade828bb984665bcb76ef31150ddccf047aba9f75fb0fd464d9",
+ "sig": "e4/2ZfUTRXgyLPY4Infu30kaFxRROLSOPm2NMH1Mfo+R0TxFErgdHCr0d2/RUprY3v2P0QY5jcq8VQ7Ddtb6Aw==",
+ "notes": "Caçadeira nova de bombeio, com cinco tiros e recarga cartucho a cartucho.",
  "minShell": "1.0.0",
- "size": 50690083
+ "size": 50696771
 }

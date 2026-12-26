@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.4",
+  "date": "2026-12-26",
+  "title": "Caçadeira nova, de cinco tiros",
+  "resumo": "A caçadeira de canos serrados dá lugar a uma de bombeio. Puxa-se o fuste a cada tiro e recarrega-se cartucho a cartucho, com R. Na missão 1, a pistola e as balas ficam bem pousadas no balcão.",
+  "fotos": [
+   {
+    "agora": "cacadeira.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.3",
   "date": "2026-12-26",
   "title": "Os prisioneiros soltam-se",
