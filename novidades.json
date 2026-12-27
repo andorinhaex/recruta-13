@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.7",
+  "date": "2026-12-27",
+  "title": "Caça aos erros",
+  "resumo": "As escadas da doca seca estavam viradas ao contrário e deixavam-te preso lá em baixo. O Sargento Vaz já não fica encravado nas vedações, a memória da placa gráfica deixou de encher a cada missão e taparam-se os buracos pretos dos mapas 3, 5 e 8. O gerador passa a ouvir-se.",
+  "fotos": [
+   {
+    "agora": "doca.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.6",
   "date": "2026-12-27",
   "title": "Os outros jogos dentro do jogo",

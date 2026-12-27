@@ -1,8 +1,8 @@
 {
- "version": "1.0.6",
- "sha256": "45366bb381598dc4640818339e8252be321d300031d0123f69839fda2683f2aa",
- "sig": "OdPe4L1//knl5ICk9IlFXMK6qOon2n1tz5Kf3nfRakTx9lRPnhG+LAl/RVAy7NM7btF2IQH3oC64hUIfhsavBw==",
- "notes": "Referências aos outros jogos do AE: Blocúria, Brama, Monstros e Mitos, aquário e Lendas de Taberna.",
+ "version": "1.0.7",
+ "sha256": "0d8d8dc14557abe7c7987b19d40b83819a5c1a7cda6d203fb0ec9efa0bd3885b",
+ "sig": "kyCc9do/iGW/LQmOilMH3POBvbSaSIe5KKVfdm+7SSn1cn0umA+mX1PRhCbVGp3/t3vvSP7NOL1uI9HPEET4DQ==",
+ "notes": "Correção de erros: escadas da doca, aliados presos, memória, buracos nos mapas e som do gerador.",
  "minShell": "1.0.0",
- "size": 51259982
+ "size": 51261443
 }
