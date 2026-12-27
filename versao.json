@@ -1,8 +1,8 @@
 {
- "version": "1.0.5",
- "sha256": "99cf15f4e485411bb4b8d8167c5067bfb00ffd2cd1a021d4d36f549cc8439355",
- "sig": "3hjfz9GfBFVpkQl/zDwmhdk6nOa4tLNjUJ9EsYjzS38EWV9I4vdMle4JUqbmuoTOWfTsJy4H2Wbey7z0urPIBA==",
- "notes": "Os corpos caem com ragdoll, as luvas já não atravessam as mangas e há vários erros corrigidos.",
+ "version": "1.0.6",
+ "sha256": "45366bb381598dc4640818339e8252be321d300031d0123f69839fda2683f2aa",
+ "sig": "OdPe4L1//knl5ICk9IlFXMK6qOon2n1tz5Kf3nfRakTx9lRPnhG+LAl/RVAy7NM7btF2IQH3oC64hUIfhsavBw==",
+ "notes": "Referências aos outros jogos do AE: Blocúria, Brama, Monstros e Mitos, aquário e Lendas de Taberna.",
  "minShell": "1.0.0",
- "size": 50458564
+ "size": 51259982
 }

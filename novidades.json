@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.6",
+  "date": "2026-12-27",
+  "title": "Os outros jogos dentro do jogo",
+  "resumo": "Há uma picareta da Blocúria na missão 1, a carabina do Brama na 3, dois estivadores a jogar Monstros e Mitos na 5, as Lendas de Taberna num computador na 6 e, na 7, um aquário a sério, com peixes a que se pode dar comida.",
+  "fotos": [
+   {
+    "agora": "referencias.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.5",
   "date": "2026-12-26",
   "title": "Quedas com ragdoll",
