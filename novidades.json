@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.8",
+  "date": "2026-12-28",
+  "title": "Mais leve, e um menu de gráficos",
+  "resumo": "O jogo desenha menos de metade das peças por imagem, com o mesmo aspeto. Há um menu Gráficos novo, no menu principal e na pausa, com Baixa, Média, Alta e Ultra e onze afinações. A imagem já não fica desfocada depois de carregar uma missão.",
+  "fotos": [
+   {
+    "agora": "graficos.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.7",
   "date": "2026-12-27",
   "title": "Caça aos erros",

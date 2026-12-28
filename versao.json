@@ -1,8 +1,8 @@
 {
- "version": "1.0.7",
- "sha256": "0d8d8dc14557abe7c7987b19d40b83819a5c1a7cda6d203fb0ec9efa0bd3885b",
- "sig": "kyCc9do/iGW/LQmOilMH3POBvbSaSIe5KKVfdm+7SSn1cn0umA+mX1PRhCbVGp3/t3vvSP7NOL1uI9HPEET4DQ==",
- "notes": "Correção de erros: escadas da doca, aliados presos, memória, buracos nos mapas e som do gerador.",
+ "version": "1.0.8",
+ "sha256": "65a0261240cba7af6fa193e826833a1fa209e044db28f01843af47be4aec63fe",
+ "sig": "y0RMk9pmlS6FvgyjLJ0DtpnW0qQyrLz7VYkAgMeUCGClpe/84xiHIr9qrz/x097zEaZJCt7vi+a08EyFdcw+BQ==",
+ "notes": "Otimização: o jogo está mais leve e tem um menu de gráficos com quatro predefinições.",
  "minShell": "1.0.0",
- "size": 51261443
+ "size": 51272815
 }
